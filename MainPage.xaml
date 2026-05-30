@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ACTIVITY3_CSELE.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            VerticalOptions="Center"
+            Padding="30,0"
+            Spacing="25">
+            <Frame>
+                <Label Text="{Binding Questions}"/>
+            </Frame>
+
+            <Frame>
+                <Label Text="{Binding Answers}"/>
+            </Frame>
+
+            <Button
+                x:Name="showanswerbtn"
+                Clicked="showanswerbtn_Clicked"
+                Text="Show answer"/>
+
+            <HorizontalStackLayout
+                HorizontalOptions="Center"
+            Spacing="25">
+                <Button
+                    x:Name="previousbtn"
+                    Clicked="previousbtn_Clicked"
+                Text="Previous"/>
+                <Button
+                    x:Name="randombtn"
+                    Clicked="randombtn_Clicked"
+                Text="Random Question"/>
+                <Button
+                    x:Name="nextbtn"
+                    Clicked="nextbtn_Clicked"
+                Text="Next"/>
+            </HorizontalStackLayout>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
